@@ -1,0 +1,122 @@
+
+[
+    {
+        "property": "background-color",
+        "group": "Background",
+        "values": ["red", "lightblue", "white"],
+        "example": "background-color: lightblue;",
+        "explanation": "Sets the background color of an element."
+    },
+    {
+        "property": "background-image",
+        "group": "Background",
+        "values": ["url(image.jpg)", "linear-gradient(...)"],
+        "example": "background-image: linear-gradient(to right, white, lightblue);",
+        "explanation": "Adds an image or gradient behind an element."
+    },
+    {
+        "property": "border",
+        "group": "Box Model",
+        "values": ["1px solid black", "2px dashed blue"],
+        "example": "border: 2px solid #315b8a;",
+        "explanation": "Adds a border around an element."
+    },
+    {
+        "property": "border-radius",
+        "group": "Box Model",
+        "values": ["5px", "12px", "50%"],
+        "example": "border-radius: 18px;",
+        "explanation": "Rounds the corners of an element."
+    },
+    {
+        "property": "box-shadow",
+        "group": "Effects",
+        "values": ["2px 2px 5px gray", "none"],
+        "example": "box-shadow: 4px 4px 10px lightgray;",
+        "explanation": "Adds a shadow around an element."
+    },
+    {
+        "property": "color",
+        "group": "Text",
+        "values": ["red", "blue", "black"],
+        "example": "color: darkblue;",
+        "explanation": "Changes the color of text."
+    },
+    {
+        "property": "display",
+        "group": "Layout",
+        "values": ["block", "inline", "flex", "grid", "none"],
+        "example": "display: flex;",
+        "explanation": "Controls how an element is displayed in the page."
+    },
+    {
+        "property": "font-family",
+        "group": "Text",
+        "values": ["Arial", "Georgia", "monospace"],
+        "example": "font-family: Georgia;",
+        "explanation": "Chooses the typeface used for text."
+    },
+    {
+        "property": "font-size",
+        "group": "Text",
+        "values": ["14px", "18px", "2rem"],
+        "example": "font-size: 24px;",
+        "explanation": "Changes the size of text."
+    },
+    {
+        "property": "font-weight",
+        "group": "Text",
+        "values": ["normal", "bold", "700"],
+        "example": "font-weight: bold;",
+        "explanation": "Makes text lighter or bolder."
+    },
+    {
+        "property": "height",
+        "group": "Box Model",
+        "values": ["100px", "auto", "50vh"],
+        "example": "height: 180px;",
+        "explanation": "Sets the height of an element."
+    },
+    {
+        "property": "margin",
+        "group": "Box Model",
+        "values": ["10px", "1rem", "auto"],
+        "example": "margin: 20px;",
+        "explanation": "Creates space outside an element's border."
+    },
+    {
+        "property": "opacity",
+        "group": "Effects",
+        "values": ["0", "0.5", "1"],
+        "example": "opacity: 0.7;",
+        "explanation": "Controls how transparent an element looks."
+    },
+    {
+        "property": "padding",
+        "group": "Box Model",
+        "values": ["10px", "1rem", "20px 10px"],
+        "example": "padding: 24px;",
+        "explanation": "Creates space inside an element's border."
+    },
+    {
+        "property": "text-align",
+        "group": "Text",
+        "values": ["left", "center", "right"],
+        "example": "text-align: center;",
+        "explanation": "Aligns text horizontally inside an element."
+    },
+    {
+        "property": "transform",
+        "group": "Effects",
+        "values": ["scale(1.1)", "rotate(5deg)", "translateX(10px)"],
+        "example": "transform: scale(1.05);",
+        "explanation": "Changes an element's size, position or rotation."
+    },
+    {
+        "property": "width",
+        "group": "Box Model",
+        "values": ["100px", "50%", "auto"],
+        "example": "width: 80%;",
+        "explanation": "Sets the width of an element."
+    }
+]
